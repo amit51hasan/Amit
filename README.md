@@ -30,3 +30,12 @@ Technology Stack
 Project Status
 
 🚧 Under Development
+
+azan-easy-bay/
+├── app/
+├── components/
+├── public/
+├── styles/
+├── lib/
+├── types/
+└── docs/
